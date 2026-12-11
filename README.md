@@ -6,8 +6,8 @@ I'm open to remote, entry-level work in **data annotation, transcription, video 
 
 ## Projects
 
+- **[WhatsApp League Bot](https://github.com/sheggs-debug/whatsapp-league-bot)**: runs moderation and tournaments for the EAGLE'S LEAGUE gaming community. It handles warnings, mutes and bans, deletes spam and links, posts fixtures with deadline reminders, and tracks results and the league table. Built with Node.js and Baileys.
 - **[Koyi Hausa](https://github.com/sheggs-debug/koyi-hausa)**: a 60-day Hausa language-learning web app with lessons, pronunciation practice, quizzes and a translator. [Try it live](https://sheggs-debug.github.io/koyi-hausa/). *(Work in progress.)*
-- **WhatsApp moderation and tournament bot**: runs moderation for the EAGLE'S LEAGUE gaming community. Members report harassment, the bot applies a one-day probation and removes repeat offenders, and it posts tournament announcements and results. *(Code coming soon.)*
 - **SHEGGS CLIPPED**: I turn long gaming streams into short clips for paid, view-based campaigns on TikTok and YouTube.
 
 ## Experience
@@ -20,7 +20,7 @@ I'm open to remote, entry-level work in **data annotation, transcription, video 
 
 ## Skills
 
-Community management · Content moderation · Chatbot development · Front-end basics (HTML, CSS, JavaScript) · Video editing · Content creation · Medical terminology
+Community management · Content moderation · Chatbot development (Node.js) · Front-end basics (HTML, CSS, JavaScript) · Video editing · Content creation · Medical terminology
 
 ## Contact
 
